@@ -33,7 +33,7 @@
 | updatedAt   	| timestamp    	| not null                                       	|
 
 Foreign key constraints: <br>
-"Spots_user_id_fkey" <br>
+"Spots_userId_fkey" <br>
 FOREIGN KEY ("userId") <br>
 REFERENCES "Users" (id) <br>
 
@@ -50,7 +50,7 @@ REFERENCES "Users" (id) <br>
 
 
 Foreign key constraints: <br>
-"Images_user_id_fkey" <br>
+"Images_spotId_fkey" <br>
 FOREIGN KEY ("spotId") <br>
 REFERENCES "Spots" (id) <br>
 
@@ -63,8 +63,8 @@ REFERENCES "Spots" (id) <br>
 | review      	| text     	| not null                                         	|
 | userId     	| int         	| not null, foreign-key (references users table)   	|
 | spotId   	| int         	| not null, foreign-key (references spots table) 	|
-| createdAt    	| int     	| not null                                         	|
-| updatedAt     | int     	| not null                                         	|
+| createdAt    	| timestamp    	| not null                                         	|
+| updatedAt     | timestamp	| not null                                         	|
 
 
 Foreign key constraints: <br>
